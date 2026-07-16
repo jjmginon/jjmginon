@@ -1,80 +1,80 @@
-# Hello, World! 👋 I'm JJ Ginon
+# JJ Ginon // Front-End Developer, Building Fast & Accessible Interfaces ⚡
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jjmginon/)
 [![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-Profile-3b3b4f?style=for-the-badge&logo=freecodecamp)](https://www.freecodecamp.org/jjmginon)
 [![X](https://img.shields.io/badge/X-Follow-333333?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jjmginon)
+[![Threads](https://img.shields.io/badge/Threads-Follow-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@jjmginon)
 [![Discord](https://img.shields.io/badge/Discord-Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/1412442178755629066)
 
-## 🚀 Freelance Front‑End Web Developer
+## 🚀 Front-End Web Developer
 
-I help brands and individuals turn ideas into **fast, accessible, and user‑friendly websites**.  
-My builds are designed to perform flawlessly across devices, meet **WCAG accessibility standards**, and consistently achieve **Lighthouse scores of 85+ on mobile and 95+ on desktop devices**.
+I build **fast, accessible, and user-friendly** websites and web apps using semantic HTML, SCSS/BEM, and modern JavaScript (ES6 modules). My projects are deployed with Netlify, version-controlled with Git, and designed with performance, accessibility, and maintainability in mind.
 
-- 🖥️ **Responsive layouts**: Mobile‑first designs that adapt seamlessly
-- ♿ **Inclusive structures**: Accessibility baked into every project
-- ⚡ **Performance focus**: Speed, SEO visibility, and optimized load times
-- ✨ **Clean code**: Semantic HTML, CSS (Flexbox, Grid, BEM), DRY principles
-- 🔧 **GitHub workflows**: Transparent, iterative, and collaborative coding
+- 🖥️ **Responsive by default** — mobile-first layouts that adapt across every screen
+- ♿ **Accessibility-focused** — WCAG-conscious contrast, ARIA patterns, and keyboard-friendly interactions
+- ✨ **Clean, systematic code** — semantic HTML, modular SCSS, BEM, and DRY principles
+- 🔧 **Serverless backends when needed** — Netlify Functions for APIs, image processing, and secure integrations
+- 🌐 **Web fundamentals first** — building a strong foundation in HTML, CSS, and modern JavaScript before adopting frameworks where they add value.
 
-💡 I believe websites should be more than visuals — they should be **systems of clarity, inclusivity, and speed**.
+💡 I believe great front-end development is a system: clean code, intuitive interfaces, accessible experiences, and performance that users can feel.
 
----
+### 🔨 Currently Building
 
-### 🔗 Useful Links
-
-- 🌐 [My First Website](https://my-webdev-journey.netlify.app/) — A personal archive of web dev concepts built with HTML, CSS, and JavaScript.
-- 📂 [Featured Project](https://coffeescript-cafe-website.netlify.app/) — Featuring CoffeeScript Café
+Refining my personal portfolio with polished UI details, stronger project case studies, and a consistent design system while continuing to deepen my JavaScript and serverless development skills.
 
 ---
 
-### 📂 Featured Project
+## 🗂️ My Portfolio
 
-#### ☕ CoffeeScript Café
-
-My flagship portfolio project — built to showcase:
-
-- 📱 Mobile‑first responsive design
-- ♿ WCAG‑compliant accessibility
-- ⚡ High Lighthouse scores (Consistently achieving 85+ on mobile and 95+ on desktop devices)
-- 🔍 SEO‑friendly semantic HTML
-
-👉 [Explore the Project](https://github.com/jjmginon/coffeescript-cafe-website)
+**[jjmginon.dev](https://jjmginon-dev.netlify.app)** — Explore my portfolio, project case studies, and the thinking behind each build.
 
 ---
 
-### 📬 Let's Connect
+## 🌟 Featured Project
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/jjmginon" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://github.com/jjmginon" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://x.com/jjmginon" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" />
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://discordapp.com/users/1412442178755629066" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" />
-      <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" />
-    </picture>
-  </a>
-</p>
+### 📦 [OptiPix](https://github.com/jjmginon/optipix) — Image Compression Tool
+
+My most complete project to date—a mobile-first image compression tool inspired by camera optics, combining a distinctive visual identity with practical serverless capabilities.
+
+- Vanilla JavaScript (ES6 modules) with a Netlify Function powered by `sharp`
+- Compresses PNG and JPG images while preserving visual quality
+- Custom "dopamine optics" branding featuring a violet-to-orange gradient, bento layout, and Bricolage Grotesque + Plus Jakarta Sans
+
+🔗 [Live Site](https://optipix.netlify.app) · [Source](https://github.com/jjmginon/optipix)
 
 ---
 
-⭐️ Follow me here on GitHub to see how I keep refining projects with **technical precision, modern aesthetics, and user‑centric solutions**.
+## 📂 Other Projects
+
+| Project                                                                   | What it does                                                                                               | Stack                                         |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
+| ☀️ [**AtmoSeek**](https://github.com/jjmginon/atmoseek)                   | Weather app with a serverless API proxy, accessible autocomplete search, and forecast-based dynamic themes | Semantic HTML · SCSS · JS · Netlify Functions |
+| ☕ [**CoffeeScript Café**](https://github.com/jjmginon/coffeescript-cafe) | Multi-page café website showcasing accessibility, performance, and modern responsive design                | Semantic HTML · CSS · BEM                     |
+| 🔍 [**NexuSearch**](https://github.com/jjmginon/nexusearch-app)           | Wikipedia search experience reimagined with a sleek cold-tech interface and cyan-glow styling              | Semantic HTML · Modular SCSS · JS             |
+| ✅ [**WaTodo**](https://github.com/jjmginon/watodo-app)                   | Accessible to-do application with localStorage persistence and a clean responsive interface                | Semantic HTML · Modular SCSS · ES6 JS         |
+| ⚔️ [**Rock Paper Scissors: PvE**](https://github.com/jjmginon/rps-pve)    | RPG-inspired duel game featuring battle animations, chant sequences, and persistent scoreboards            | Semantic HTML · Modular SCSS · ES6 JS         |
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Core**
+HTML5 · CSS3 · SCSS · JavaScript (ES6+)
+
+**Architecture & Practices**
+Semantic HTML · BEM · Responsive Design · Accessibility (WCAG) · Mobile-First Development · Performance Optimization
+
+**Tools & Deployment**
+Git · GitHub · Netlify · Netlify Functions
+
+---
+
+## 📚 Certifications
+
+- 🏆 [Responsive Web Design Certification (v9)](https://www.freecodecamp.org/certification/jjmginon/responsive-web-design-v9)
+- 🏆 [Legacy Responsive Web Design Certification (v8)](https://www.freecodecamp.org/certification/jjmginon/responsive-web-design)
+- 🏆 [JavaScript Algorithms and Data Structures Certification (v9)](https://www.freecodecamp.org/certification/jjmginon/javascript-v9)
+
+---
+
+⭐️ Building thoughtful front-end experiences—one project at a time, with clean code, accessible design, and a commitment to continuous learning.
