@@ -71,9 +71,10 @@ Git · GitHub · Netlify · Netlify Functions
 
 ## 📚 Certifications
 
-- 🏆 [Responsive Web Design Certification (v9)](https://www.freecodecamp.org/certification/jjmginon/responsive-web-design-v9)
-- 🏆 [Legacy Responsive Web Design Certification (v8)](https://www.freecodecamp.org/certification/jjmginon/responsive-web-design)
-- 🏆 [JavaScript Algorithms and Data Structures Certification (v9)](https://www.freecodecamp.org/certification/jjmginon/javascript-v9)
+- 🏆 [Responsive Web Design Certification](https://www.freecodecamp.org/certification/jjmginon/responsive-web-design-v9)
+- 🏆 [Legacy Responsive Web Design V8 Certification](https://www.freecodecamp.org/certification/jjmginon/responsive-web-design)
+- 🏆 [JavaScript Certification](https://www.freecodecamp.org/certification/jjmginon/javascript-v9)
+- 🏆 [Legacy JavaScript Algorithms and Data Structures V8 Certification](https://www.freecodecamp.org/certification/jjmginon/javascript-algorithms-and-data-structures-v8)
 
 ---
 
